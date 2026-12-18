@@ -36,6 +36,12 @@ def test_html_to_clean_markdown_strips_noise_and_preserves_structure():
     assert "ads.example.com" not in md
 
 
+def test_html_to_clean_markdown_preserves_video_title_link():
+    html = '<p><video title="How to Turn Off AI Tools" src="https://example.com/demo.mp4"></video></p>'
+    md = html_to_clean_markdown(html)
+    assert md == "[How to Turn Off AI Tools](https://example.com/demo.mp4)"
+
+
 def test_build_slug_prefers_url_slug_and_falls_back_to_title():
     assert (
         build_slug(
