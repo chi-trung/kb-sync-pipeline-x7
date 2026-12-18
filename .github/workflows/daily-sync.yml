@@ -1,0 +1,52 @@
+name: Daily Knowledge Base Sync
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run scrape and delta sync
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FILE_SEARCH_STORE_NAME: ${{ vars.FILE_SEARCH_STORE_NAME }}
+        run: python main.py
+
+      - name: Upload run logs artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-sync-logs
+          path: |
+            logs/last_run.json
+            logs/last_run.log
+
+      - name: Persist updated articles, state, and logs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add articles/ state/ logs/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(sync): update knowledge base delta and run logs"
+            git push
+          else
+            echo "No changes to commit."
+          fi
