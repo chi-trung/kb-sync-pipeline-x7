@@ -3,3 +3,4 @@
 [2026-12-18T12:15:26Z] mode=dry-run store=(dry-run) scraped=39 uploaded=0 added=39 updated=0 skipped=0 chunks_embedded=319 total_chunks_est=319 errors=0 duration=2.06s
 [2026-12-18T12:51:23Z] mode=full-sync store=fileSearchStores/kbsupportassistantstore-s4h68b88yic6 scraped=39 uploaded=39 added=39 updated=0 skipped=0 chunks_embedded=319 total_chunks_est=319 errors=0 duration=339.89s
 [2026-12-18T12:51:37Z] mode=full-sync store=fileSearchStores/kbsupportassistantstore-s4h68b88yic6 scraped=39 uploaded=0 added=0 updated=0 skipped=39 chunks_embedded=0 total_chunks_est=319 errors=0 duration=6.44s
+[2026-12-18T13:14:01Z] mode=full-sync store=fileSearchStores/kbsupportassistantstore-s4h68b88yic6 scraped=39 uploaded=0 added=0 updated=0 skipped=39 chunks_embedded=0 total_chunks_est=319 errors=0 duration=1.98s
