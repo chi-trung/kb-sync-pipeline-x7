@@ -1,8 +1,9 @@
 """Unit tests for Zendesk HTML cleaning, Markdown conversion, and scraping."""
 
-from unittest.mock import MagicMock
+from unittest.mock import MagicMock, patch
 
 from src.scraper import (
+    _get_json_with_retry,
     build_slug,
     compute_content_hash,
     html_to_clean_markdown,
@@ -73,6 +74,7 @@ def test_render_article_markdown_includes_article_url_and_deterministic_hash():
 def test_scrape_articles_to_dir_handles_duplicate_slugs(tmp_path):
     mock_session = MagicMock()
     page_resp = MagicMock()
+    page_resp.status_code = 200
     page_resp.json.return_value = {
         "articles": [
             {
@@ -114,3 +116,17 @@ def test_scrape_articles_to_dir_handles_duplicate_slugs(tmp_path):
     assert len(scraped) == 2
     assert (tmp_path / "duplicate-name.md").exists()
     assert (tmp_path / "duplicate-name-102.md").exists()
+
+
+def test_get_json_with_retry_handles_rate_limit():
+    mock_session = MagicMock()
+    rate_limited = MagicMock(status_code=429, headers={"Retry-After": "1"})
+    ok_resp = MagicMock(status_code=200)
+    ok_resp.json.return_value = {"articles": []}
+    mock_session.get.side_effect = [rate_limited, ok_resp]
+
+    with patch("src.scraper.time.sleep") as mock_sleep:
+        payload = _get_json_with_retry(mock_session, "https://example.com/api")
+
+    assert payload == {"articles": []}
+    mock_sleep.assert_called_once_with(1.0)

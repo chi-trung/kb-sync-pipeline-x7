@@ -5,6 +5,7 @@ import hashlib
 import logging
 from pathlib import Path
 import re
+import time
 from typing import Iterable
 from urllib.parse import urlparse
 
@@ -160,6 +161,28 @@ def compute_content_hash(markdown: str) -> str:
     return hashlib.sha256(markdown.encode("utf-8")).hexdigest()
 
 
+def _get_json_with_retry(
+    http: requests.Session,
+    url: str,
+    timeout: int = 30,
+    max_attempts: int = 3,
+) -> dict | None:
+    """GET JSON with polite backoff on HTTP 429/5xx; returns None on 404."""
+    for attempt in range(max_attempts):
+        resp = http.get(url, timeout=timeout)
+        if resp.status_code == 404:
+            return None
+        if resp.status_code == 429 or resp.status_code >= 500:
+            if attempt < max_attempts - 1:
+                retry_after = resp.headers.get("Retry-After")
+                delay = float(retry_after) if retry_after and retry_after.isdigit() else float(2**attempt)
+                time.sleep(min(delay, 10.0))
+                continue
+        resp.raise_for_status()
+        return resp.json()
+    return None
+
+
 def fetch_zendesk_articles(
     base_url: str,
     locale: str = "en-us",
@@ -184,9 +207,9 @@ def fetch_zendesk_articles(
 
     if max_articles <= 0 or regular_limit > 0:
         while next_url:
-            response = http.get(next_url, timeout=timeout)
-            response.raise_for_status()
-            payload = response.json()
+            payload = _get_json_with_retry(http, next_url, timeout=timeout)
+            if not payload:
+                break
 
             for article in payload.get("articles", []):
                 if article.get("draft") or not article.get("body"):
@@ -213,11 +236,8 @@ def fetch_zendesk_articles(
             f"{base_url.rstrip('/')}/api/v2/help_center/{locale}/articles/{article_id}.json"
         )
         try:
-            resp = http.get(detail_url, timeout=timeout)
-            if resp.status_code == 404:
-                continue
-            resp.raise_for_status()
-            article = resp.json().get("article")
+            payload = _get_json_with_retry(http, detail_url, timeout=timeout)
+            article = payload.get("article") if payload else None
             if article and not article.get("draft") and article.get("body"):
                 seen_ids.add(article_id)
                 collected.append(article)
