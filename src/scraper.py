@@ -73,6 +73,16 @@ class _PreservingMarkdownConverter(MarkdownConverter):
             return f'[{label}]({href} "{title}")'
         return f"[{label}]({href})"
 
+    def convert_video(self, el, text, parent_tags=None):
+        src = (el.get("src") or "").strip()
+        if not src:
+            source_el = el.find("source")
+            src = (source_el.get("src") or "").strip() if source_el else ""
+        if not src:
+            return ""
+        label = (el.get("title") or "").strip() or "Video"
+        return f"[{label}]({src})"
+
 
 def html_to_clean_markdown(html: str) -> str:
     """Strip navigation/ads/embeds from article HTML and convert to clean Markdown."""

@@ -11,7 +11,7 @@ Last Updated: 2026-11-25T17:02:45Z
 
 With the Eventbrite Events app, it's possible to display upcoming events from Eventbrite on your digital signs. Promote your own events, or those of a venue or organizer you love, complete with dates, venues, ticket prices and a QR code viewers can scan to get tickets.
 
-[](https://support.optisigns.com/hc/article_attachments/57484795445267)
+[How to use the Eventbrite Events app in OptiSigns](https://support.optisigns.com/hc/article_attachments/57484795445267)
 
 Let's get started.
 

@@ -128,7 +128,7 @@ For the full list of service providers and how OptiSigns handles AI data, see th
 
 There isn't a single switch that turns off every AI tool. Each tool is controlled on its own:
 
-[](https://support.optisigns.com/hc/article_attachments/57688530812947)
+[How to Turn Off AI Tools in OptiSigns](https://support.optisigns.com/hc/article_attachments/57688530812947)
 
 - **AI Connector** - The Account Owner or a Super Admin unchecks **Enable AI connector (MCP)** in **Settings** > **Preferences** > **General**, then clicks **Save Changes**. Every connected assistant stops working right away. To disconnect only your own assistant, remove OptiSigns from that assistant's settings.
 - **OptiDev** - OptiDev is off unless you activate it. To stop using it, go to **Account Add-Ons** on your **Subscription Plan** page and cancel the OptiDev add-on or its trial.

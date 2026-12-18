@@ -19,7 +19,7 @@ The New Designer is OptiSigns' new design editor, and our most feature-rich app:
 | **NOTE** |
 | The New Designer is on by default for accounts created from November 2026, and is rolling out to existing accounts over the coming months. If your Designer looks different from the screenshots here, your account is still on Designer 2.0. Designs made in the New Designer can't be opened in Designer 2.0, so keep them in their own folder if your team uses both. |
 
-[](https://support.optisigns.com/hc/article_attachments/57646490675987)
+[Introducing the New Designer](https://support.optisigns.com/hc/article_attachments/57646490675987)
 
 ---
 
