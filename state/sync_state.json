@@ -1,0 +1,395 @@
+{
+  "articles": {
+    "360051014713": {
+      "content_hash": "6571a25de843fef12016bd77afaf7bce2c83a6c8d61bb72833b89e96dec1dc87",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtouseyoutubewithoptisign-fh1igrhmh14f",
+      "estimated_chunks": 7,
+      "filename": "how-to-use-youtube-with-optisigns.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns",
+      "title": "How to Use YouTube with OptiSigns",
+      "token_count": 2277,
+      "updated_at": "2026-11-25T18:07:32Z"
+    },
+    "360060202914": {
+      "content_hash": "62293d23daf1b0c2f619fdcf2518ee50a4aa572d021121c29d8f6bd4c5d3f4e8",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtouseyoutubechannelwitho-iffql9jd76o4",
+      "estimated_chunks": 3,
+      "filename": "how-to-use-youtube-channel-with-optisigns.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360060202914-How-to-use-YouTube-Channel-with-OptiSigns",
+      "title": "How to use YouTube Channel with OptiSigns",
+      "token_count": 871,
+      "updated_at": "2026-11-25T18:06:45Z"
+    },
+    "48626115821459": {
+      "content_hash": "57ba4791b111a054dcfa5d17c8937510f4993a03ecbb8a38854ebe1229e6800d",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousetheyoutubedashboard-kqgo1ocm8s0d",
+      "estimated_chunks": 5,
+      "filename": "how-to-use-the-youtube-dashboard-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/48626115821459-How-to-Use-the-YouTube-Dashboard-App",
+      "title": "How to Use the YouTube Dashboard App",
+      "token_count": 1840,
+      "updated_at": "2026-11-25T17:03:44Z"
+    },
+    "48656950622227": {
+      "content_hash": "79c4b2b603bb3ff659af245ecd15964801da2e3db9f91c39fd94dfcdd8e4102f",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousethegooglesearchcons-lb9qum7l53zv",
+      "estimated_chunks": 6,
+      "filename": "how-to-use-the-google-search-console-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/48656950622227-How-to-Use-the-Google-Search-Console-App",
+      "title": "How to Use the Google Search Console App",
+      "token_count": 1851,
+      "updated_at": "2026-11-25T17:03:43Z"
+    },
+    "48751096814995": {
+      "content_hash": "b22cc3188bae3bdf020c2407ce2d602e03b6056c923bd7ec0830d266350c31bf",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousethegoogleadsdashboa-16jdotyis1eu",
+      "estimated_chunks": 6,
+      "filename": "how-to-use-the-google-ads-dashboard-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/48751096814995-How-to-Use-the-Google-Ads-Dashboard-App",
+      "title": "How to Use the Google Ads Dashboard App",
+      "token_count": 1918,
+      "updated_at": "2026-11-25T17:03:41Z"
+    },
+    "49039295567891": {
+      "content_hash": "b1659a672b934d3b3590577dfc1be397a58930494fcb923777a0ed43fb599ea4",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/chromeospwainstructionsmd-avfkey5tyyro",
+      "estimated_chunks": 8,
+      "filename": "chromeos-pwa-instructions.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions",
+      "title": "ChromeOS PWA Instructions",
+      "token_count": 2795,
+      "updated_at": "2026-11-25T17:47:44Z"
+    },
+    "51343184586643": {
+      "content_hash": "5919487c628c3259073070a80db385670e0745fd79803b91cdd3d986a9f926a4",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/connectciscowebexroomstoopt-k8n4ru71izfk",
+      "estimated_chunks": 8,
+      "filename": "connect-cisco-webex-rooms-to-optisigns-digital-signage.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage",
+      "title": "Connect Cisco Webex Rooms to OptiSigns Digital Signage",
+      "token_count": 2789,
+      "updated_at": "2026-11-25T17:03:37Z"
+    },
+    "52069065128723": {
+      "content_hash": "12f314ff048844ef548a897a8138fca0c7acacd1b7ec1e8d8c055025032ea9ab",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/connectzoomroomstooptisigns-2j60buu9ai39",
+      "estimated_chunks": 7,
+      "filename": "connect-zoom-rooms-to-optisigns-digital-signage.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage",
+      "title": "Connect Zoom Rooms to OptiSigns Digital Signage",
+      "token_count": 2503,
+      "updated_at": "2026-11-25T17:03:35Z"
+    },
+    "52113036672403": {
+      "content_hash": "65ea8eb6488a4db5bc3a9dbfa797ab60f0933465923786c48ace538c56c25307",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/roomintegrationsturnyourmee-s2qb1vvjn1sm",
+      "estimated_chunks": 6,
+      "filename": "room-integrations-turn-your-meeting-rooms-into-digital-signage.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/52113036672403-Room-Integrations-Turn-Your-Meeting-Rooms-into-Digital-Signage",
+      "title": "Room Integrations: Turn Your Meeting Rooms into Digital Signage",
+      "token_count": 2087,
+      "updated_at": "2026-11-25T17:03:33Z"
+    },
+    "52350277262483": {
+      "content_hash": "ffcdd65d4b5deba2e352c2fdfb7dd1a8de0da905411e58165096f5ded535231a",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/connectmicrosoftteamsroomst-ydrh5jcmxecj",
+      "estimated_chunks": 12,
+      "filename": "connect-microsoft-teams-rooms-to-optisigns-digital-signage.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage",
+      "title": "Connect Microsoft Teams Rooms to OptiSigns Digital Signage",
+      "token_count": 4147,
+      "updated_at": "2026-11-25T17:03:31Z"
+    },
+    "52412502456083": {
+      "content_hash": "44db8217d3116b269ee8a0de0a45ae2fd766c0195e0119942cdf7adac34f47ae",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/connectgooglemeethardwareto-mf2fnck38vrn",
+      "estimated_chunks": 8,
+      "filename": "connect-google-meet-hardware-to-optisigns-digital-signage.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage",
+      "title": "Connect Google Meet Hardware to OptiSigns Digital Signage",
+      "token_count": 2603,
+      "updated_at": "2026-11-25T17:03:29Z"
+    },
+    "52523606879251": {
+      "content_hash": "50d29fff6e690f2f0abaafce6bfdea2a95d56fb79b276edd23e346a0c7b8ef52",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/optisignsdigitalsignageappf-dqzgz4teokkn",
+      "estimated_chunks": 6,
+      "filename": "optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/52523606879251-OptiSigns-Digital-Signage-App-for-Zoom-Adding-Using-and-Removing-the-App",
+      "title": "OptiSigns Digital Signage App for Zoom \u2014 Adding, Using, and Removing the App",
+      "token_count": 2121,
+      "updated_at": "2026-11-25T17:03:27Z"
+    },
+    "53028011485715": {
+      "content_hash": "25a0b36c6f2f3ddbcc1d8bc1b560db6d7bf8924ce3a1ace95a35da39e6a0242a",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtodisplayasnowflakedashb-8mbzcjnzun4n",
+      "estimated_chunks": 6,
+      "filename": "how-to-display-a-snowflake-dashboard-with-optisigns.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/53028011485715-How-to-Display-a-Snowflake-Dashboard-with-OptiSigns",
+      "title": "How to Display a Snowflake Dashboard with OptiSigns",
+      "token_count": 2041,
+      "updated_at": "2026-11-25T17:03:23Z"
+    },
+    "53095698149011": {
+      "content_hash": "47100d8ac69f8c8feb7da3584fc2a63b6c12b56c014848acf5ba91c6bf073156",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/usingthejapanearthquakeappm-1pqjxz45e95g",
+      "estimated_chunks": 4,
+      "filename": "using-the-japan-earthquake-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/53095698149011-Using-the-Japan-Earthquake-App",
+      "title": "Using the Japan Earthquake App",
+      "token_count": 1195,
+      "updated_at": "2026-11-25T17:12:31Z"
+    },
+    "53216900345875": {
+      "content_hash": "cbe9a70daae42353074eb08c82802fd77a9b1826c070c180bc15d8523fe8db7a",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/whataccessdoesoptisignshave-9jvre37njh2w",
+      "estimated_chunks": 5,
+      "filename": "what-access-does-optisigns-have-to-my-account-and-devices.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/53216900345875-What-Access-Does-OptiSigns-Have-to-My-Account-and-Devices",
+      "title": "What Access Does OptiSigns Have to My Account and Devices?",
+      "token_count": 1513,
+      "updated_at": "2026-11-25T17:17:42Z"
+    },
+    "53293393593491": {
+      "content_hash": "85fde99ba383583464c9ee65f34707923a5c8fd568c41fabcbf5a17ae49eb839",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/referearnoptisignsreferralp-y4wo2ak4bnet",
+      "estimated_chunks": 4,
+      "filename": "refer-earn-optisigns-referral-program.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/53293393593491-Refer-Earn-OptiSigns-Referral-Program",
+      "title": "Refer & Earn: OptiSigns Referral Program",
+      "token_count": 1252,
+      "updated_at": "2026-11-25T17:16:45Z"
+    },
+    "53497007807251": {
+      "content_hash": "d594a7d1924ba429dac2df3a350d6a1690586c0dd8ade9a88ff96014050e6191",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/devicemanagementandmassprov-74h6srarizn0",
+      "estimated_chunks": 10,
+      "filename": "device-management-and-mass-provisioning.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning",
+      "title": "Device Management and Mass Provisioning",
+      "token_count": 3566,
+      "updated_at": "2026-11-25T17:47:47Z"
+    },
+    "53952018650515": {
+      "content_hash": "24d753708e5c6ffd9dca115ca16c41e6963ce809ee6bbb198b3511093909e989",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtodisplaydatabricksdashb-oep3ms52wpvo",
+      "estimated_chunks": 11,
+      "filename": "how-to-display-databricks-dashboards-on-optisigns.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/53952018650515-How-to-Display-Databricks-Dashboards-on-OptiSigns",
+      "title": "How to Display Databricks Dashboards on OptiSigns",
+      "token_count": 3862,
+      "updated_at": "2026-11-25T17:12:45Z"
+    },
+    "54095075680275": {
+      "content_hash": "95295297ea1ef0bf41e6ae0a31fdb82d5b9d1ea6805cd5a4b74bdd30a4fb4058",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/optidevaddonfreetrialandpri-zgpjt9talrey",
+      "estimated_chunks": 9,
+      "filename": "optidev-add-on-free-trial-and-pricing.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
+      "title": "OptiDev Add-on - Free Trial and Pricing",
+      "token_count": 3152,
+      "updated_at": "2026-12-15T17:56:15Z"
+    },
+    "55416185869331": {
+      "content_hash": "8f7e89d918855495fd8ba88b33962446cf39c55036b7dc0174b1f9c572f1f0b9",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/broadcastsendscheduledsnaps-bsfhfthn5ebd",
+      "estimated_chunks": 7,
+      "filename": "broadcast-send-scheduled-snapshots-of-your-dashboards.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55416185869331-Broadcast-Send-Scheduled-Snapshots-of-Your-Dashboards",
+      "title": "Broadcast: Send Scheduled Snapshots of Your Dashboards",
+      "token_count": 2520,
+      "updated_at": "2026-11-25T17:03:09Z"
+    },
+    "55416186918163": {
+      "content_hash": "b6db65e50b5a9caef5f58b9b232bbf466c07a193c1b055fd8b25bcd12bf819d7",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtogetamicrosoftteamswebh-c5vdpkfs3am5",
+      "estimated_chunks": 4,
+      "filename": "how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55416186918163-How-to-Get-a-Microsoft-Teams-Webhook-URL-for-OptiSigns-Broadcast",
+      "title": "How to Get a Microsoft Teams Webhook URL for OptiSigns Broadcast",
+      "token_count": 1168,
+      "updated_at": "2026-11-25T17:10:49Z"
+    },
+    "55447693635731": {
+      "content_hash": "cf4e4c5ef1e3416ebd3ed812d2bb8f86870f1713d0cc7c6cff6d7201c72db5eb",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtodisplaygrafanadashboar-4re86pxvxrg2",
+      "estimated_chunks": 22,
+      "filename": "how-to-display-grafana-dashboards-on-optisigns.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns",
+      "title": "How to Display Grafana Dashboards on OptiSigns",
+      "token_count": 7906,
+      "updated_at": "2026-11-25T17:12:48Z"
+    },
+    "55450681344915": {
+      "content_hash": "ddb385da9ef240632a3ac5c74e4d0ebcb8e0afef8ecf10744cc8b29a8038755f",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/connectsharepointnewstoopti-s2x2v7fntpc2",
+      "estimated_chunks": 11,
+      "filename": "connect-sharepoint-news-to-optisigns-digital-signage.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55450681344915-Connect-SharePoint-News-to-OptiSigns-Digital-Signage",
+      "title": "Connect SharePoint News to OptiSigns Digital Signage",
+      "token_count": 3696,
+      "updated_at": "2026-11-25T17:10:32Z"
+    },
+    "55640830295187": {
+      "content_hash": "f61b6cd57a25817ae1c5295fbaca940a308c12990f251ff95ab55d446fd90de9",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/usingthejapantransitappmd-5xky85d7tzey",
+      "estimated_chunks": 8,
+      "filename": "using-the-japan-transit-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55640830295187-Using-the-Japan-Transit-App",
+      "title": "Using the Japan Transit App",
+      "token_count": 2691,
+      "updated_at": "2026-11-25T17:12:36Z"
+    },
+    "55669121864979": {
+      "content_hash": "8ca28c1f51a4e9f04ed4f40c8c1146c49e9bc6ac147e3afe35bdd9ac6f349808",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/usingtheflightscheduleappmd-miptcc5qn211",
+      "estimated_chunks": 9,
+      "filename": "using-the-flight-schedule-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55669121864979-Using-the-Flight-Schedule-App",
+      "title": "Using the Flight Schedule App",
+      "token_count": 2928,
+      "updated_at": "2026-11-25T17:12:27Z"
+    },
+    "55709616003219": {
+      "content_hash": "60f9a62e96c2addb34d73e40c1ff8cc476a817f3b1253d402cc505ce6316f2c2",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/usingthexsocialappaddonmd-x0i9pal0ulde",
+      "estimated_chunks": 9,
+      "filename": "using-the-x-social-app-add-on.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55709616003219-Using-the-X-Social-App-Add-On",
+      "title": "Using the X Social App / Add-On",
+      "token_count": 2944,
+      "updated_at": "2026-11-25T17:14:54Z"
+    },
+    "55719322614803": {
+      "content_hash": "e9e88f6d41ded83a8c1fd8d9f5270a50b6f5a12a669b90c2f894c2770fcf8436",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/inboundwebhookdatasourcesin-sxw1q4ydfwjw",
+      "estimated_chunks": 11,
+      "filename": "inbound-webhook-datasources-in-designer.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55719322614803-Inbound-Webhook-DataSources-in-Designer",
+      "title": "Inbound Webhook DataSources in Designer",
+      "token_count": 3686,
+      "updated_at": "2026-11-25T17:02:55Z"
+    },
+    "55895814798739": {
+      "content_hash": "06a8246d46d0af4642334a56ab9590289f8f5b19d229ad31ad1c45053053cbe5",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtodisplaysalesforcedashb-mmngfv43w4fx",
+      "estimated_chunks": 14,
+      "filename": "how-to-display-salesforce-dashboards-and-reports-on-optisigns.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55895814798739-How-to-Display-Salesforce-Dashboards-and-Reports-on-OptiSigns",
+      "title": "How to Display Salesforce Dashboards and Reports on OptiSigns",
+      "token_count": 4868,
+      "updated_at": "2026-11-25T17:02:53Z"
+    },
+    "55906396437523": {
+      "content_hash": "6af094f7d0f9c1fbefeb9eb191bd9fa53f728bb01f526ea6a0bb8f80a6b949a5",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousetheweatherradarappm-w8mxn4n33fms",
+      "estimated_chunks": 5,
+      "filename": "how-to-use-the-weather-radar-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App",
+      "title": "How to Use the Weather Radar App",
+      "token_count": 1667,
+      "updated_at": "2026-11-25T17:15:38Z"
+    },
+    "56493703696659": {
+      "content_hash": "ab376803e57e723fd5a6ade475ca0d5439f8978f8fb2f3edd38303ddb09e6da0",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtodisplaydatadogdashboar-qvw6io7jbew5",
+      "estimated_chunks": 9,
+      "filename": "how-to-display-datadog-dashboards-on-optisigns.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
+      "title": "How to Display Datadog Dashboards on OptiSigns",
+      "token_count": 3206,
+      "updated_at": "2026-12-01T04:08:56Z"
+    },
+    "56498363329683": {
+      "content_hash": "28308969ce4ba2edd1dd344f3976fbc1ea52ff5c3a9d41b56ea020eec792fd3f",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousetheairqualityindexa-nb9nhm02p0x9",
+      "estimated_chunks": 6,
+      "filename": "how-to-use-the-air-quality-index-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/56498363329683-How-to-Use-the-Air-Quality-Index-App",
+      "title": "How to Use the Air Quality Index App",
+      "token_count": 1857,
+      "updated_at": "2026-11-25T17:15:29Z"
+    },
+    "56498391179667": {
+      "content_hash": "ea3040a769412d3706e749ce11a28ef92575a02f6ec7807c11a5dff09ccbc4ee",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousetheeventbriteevents-u04b9a66vnz1",
+      "estimated_chunks": 7,
+      "filename": "how-to-use-the-eventbrite-events-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/56498391179667-How-to-Use-the-Eventbrite-Events-App",
+      "title": "How to Use the Eventbrite Events App",
+      "token_count": 2324,
+      "updated_at": "2026-11-25T17:02:45Z"
+    },
+    "56987330525587": {
+      "content_hash": "e97eb4263cc0e1bff48b87d69a51ce670f9874b2cb4db1812f88a0ea1189d106",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/connectchatgptclaudeandgrok-z9hmy6jqkawy",
+      "estimated_chunks": 7,
+      "filename": "connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector",
+      "title": "Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector",
+      "token_count": 2515,
+      "updated_at": "2026-12-15T17:56:17Z"
+    },
+    "57645638683411": {
+      "content_hash": "b5cfa848ccba8038a107d68bce10c991d88672322026f06d54be0692ba95dc30",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/thenewdesignercompletefeatu-5qud3f20s0pc",
+      "estimated_chunks": 19,
+      "filename": "the-new-designer-complete-feature-guide.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/57645638683411-The-New-Designer-Complete-Feature-Guide",
+      "title": "The New Designer: Complete Feature Guide",
+      "token_count": 6658,
+      "updated_at": "2026-11-25T17:20:22Z"
+    },
+    "57688527779219": {
+      "content_hash": "f674f49b1b734b50107fdb54d1836333429d673d4b494fe4d853c0e785350afa",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/aitoolsinoptisignsoptibotai-kegpp3yga0nl",
+      "estimated_chunks": 8,
+      "filename": "ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector",
+      "title": "AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector",
+      "token_count": 2675,
+      "updated_at": "2026-12-15T17:46:47Z"
+    },
+    "57730354923923": {
+      "content_hash": "32f59e9ae8a758160298f908ee70140bccf41c70c4ea407516cb56ef398a6bb3",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/billingpurchaseordersinvoic-pel3nsa2hy2p",
+      "estimated_chunks": 6,
+      "filename": "billing-purchase-orders-invoices-and-tax-exemption.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/57730354923923-Billing-Purchase-Orders-Invoices-and-Tax-Exemption",
+      "title": "Billing: Purchase Orders, Invoices and Tax Exemption",
+      "token_count": 1863,
+      "updated_at": "2026-11-25T17:16:41Z"
+    },
+    "57946980891027": {
+      "content_hash": "208ea5cc29a194502f7d9d6faa49acc0499605fa202dca7ec1f72170330c8145",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/optisignsmeetingviewerforzo-o9i6zf62qh0x",
+      "estimated_chunks": 10,
+      "filename": "optisigns-meeting-viewer-for-zoom.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom",
+      "title": "OptiSigns Meeting Viewer for Zoom",
+      "token_count": 3439,
+      "updated_at": "2026-11-30T17:51:01Z"
+    },
+    "58092679349907": {
+      "content_hash": "93433e65327a1e0b4d235c2841e2f171aba82c1f7ae62ceccca70d3db5aac2e7",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousethe25liveappmd-wjwb8zfyze6a",
+      "estimated_chunks": 11,
+      "filename": "how-to-use-the-25live-app.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
+      "title": "How to Use the 25Live App",
+      "token_count": 3698,
+      "updated_at": "2026-12-09T18:21:27Z"
+    },
+    "58353855836307": {
+      "content_hash": "666f76f1cddc2b91bd1ebc4ebc2721759f05436cdbe679b2694034f0f1e3eb07",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousetrashtorestoredelet-4oq2j04mbjpa",
+      "estimated_chunks": 5,
+      "filename": "how-to-use-trash-to-restore-deleted-content.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
+      "title": "How to Use Trash to Restore Deleted Content",
+      "token_count": 1770,
+      "updated_at": "2026-12-11T18:06:45Z"
+    }
+  },
+  "store_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6"
+}
