@@ -1,14 +1,14 @@
 {
-  "timestamp_utc": "2026-12-18T13:14:01Z",
+  "timestamp_utc": "2026-12-18T13:24:19Z",
   "mode": "full-sync",
-  "duration_seconds": 1.98,
+  "duration_seconds": 34.73,
   "store_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6",
   "files_scraped": 39,
-  "files_uploaded": 0,
+  "files_uploaded": 3,
   "added": 0,
-  "updated": 0,
-  "skipped": 39,
-  "chunks_embedded_this_run": 0,
+  "updated": 3,
+  "skipped": 36,
+  "chunks_embedded_this_run": 34,
   "total_chunks_estimated": 319,
   "errors": []
 }

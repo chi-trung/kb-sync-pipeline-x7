@@ -1,5 +1,8 @@
 # KB Support Sync & Assistant
 
+[![CI](https://github.com/chi-trung/kb-sync-pipeline-x7/actions/workflows/ci.yml/badge.svg)](https://github.com/chi-trung/kb-sync-pipeline-x7/actions/workflows/ci.yml)
+[![Daily Knowledge Base Sync](https://github.com/chi-trung/kb-sync-pipeline-x7/actions/workflows/daily-sync.yml/badge.svg)](https://github.com/chi-trung/kb-sync-pipeline-x7/actions/workflows/daily-sync.yml)
+
 Automated Zendesk Help Center scraper, Markdown normalizer, and daily delta sync pipeline to a **Google Gemini File Search Store**.
 
 ## 1. Setup
@@ -59,7 +62,7 @@ docker run --rm -e API_KEY=your_gemini_api_key_here kb-sync-job main.py
 Scheduled daily at `02:00 UTC` via [`.github/workflows/daily-sync.yml`](.github/workflows/daily-sync.yml). Each run commits updated `articles/`, `state/sync_state.json`, and run logs back to the repository and uploads a workflow artifact:
 - Latest run summary JSON: [`logs/last_run.json`](logs/last_run.json)
 - Latest run history line log: [`logs/last_run.log`](logs/last_run.log)
-- GitHub Actions workflow runs: [Daily Knowledge Base Sync runs](https://github.com/chi-trung/kb-sync-pipeline-x7/actions)
+- GitHub Actions workflow runs: [Daily Knowledge Base Sync](https://github.com/chi-trung/kb-sync-pipeline-x7/actions) (verified run: [#50302615696](https://github.com/chi-trung/kb-sync-pipeline-x7/actions/runs/50302615696))
 
 ## 4. Assistant Sanity Check Screenshot
 

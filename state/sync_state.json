@@ -311,13 +311,13 @@
       "updated_at": "2026-11-25T17:15:29Z"
     },
     "56498391179667": {
-      "content_hash": "ea3040a769412d3706e749ce11a28ef92575a02f6ec7807c11a5dff09ccbc4ee",
-      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousetheeventbriteevents-u04b9a66vnz1",
+      "content_hash": "e09384a0b1f35ad31d13851b23149424c394cbbf94005bfc7b7793c39e03985e",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtousetheeventbriteevents-d9sggbor1zcd",
       "estimated_chunks": 7,
       "filename": "how-to-use-the-eventbrite-events-app.md",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/56498391179667-How-to-Use-the-Eventbrite-Events-App",
       "title": "How to Use the Eventbrite Events App",
-      "token_count": 2324,
+      "token_count": 2339,
       "updated_at": "2026-11-25T17:02:45Z"
     },
     "56987330525587": {
@@ -331,23 +331,23 @@
       "updated_at": "2026-12-15T17:56:17Z"
     },
     "57645638683411": {
-      "content_hash": "b5cfa848ccba8038a107d68bce10c991d88672322026f06d54be0692ba95dc30",
-      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/thenewdesignercompletefeatu-5qud3f20s0pc",
+      "content_hash": "d494765232e5dba00c33b337064f8899592538a7860f2838b9da080400353cbb",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/thenewdesignercompletefeatu-iqjxagyh0q8s",
       "estimated_chunks": 19,
       "filename": "the-new-designer-complete-feature-guide.md",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/57645638683411-The-New-Designer-Complete-Feature-Guide",
       "title": "The New Designer: Complete Feature Guide",
-      "token_count": 6658,
+      "token_count": 6663,
       "updated_at": "2026-11-25T17:20:22Z"
     },
     "57688527779219": {
-      "content_hash": "f674f49b1b734b50107fdb54d1836333429d673d4b494fe4d853c0e785350afa",
-      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/aitoolsinoptisignsoptibotai-kegpp3yga0nl",
+      "content_hash": "984d63e709251ba4e7d8a939df03b6448ae930013668697b1c3671b8c13049f3",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/aitoolsinoptisignsoptibotai-mjyzen9j363t",
       "estimated_chunks": 8,
       "filename": "ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector",
       "title": "AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector",
-      "token_count": 2675,
+      "token_count": 2687,
       "updated_at": "2026-12-15T17:46:47Z"
     },
     "57730354923923": {
