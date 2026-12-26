@@ -1,7 +1,7 @@
 {
-  "timestamp_utc": "2026-12-25T08:30:30Z",
+  "timestamp_utc": "2026-12-26T08:05:03Z",
   "mode": "full-sync",
-  "duration_seconds": 2.84,
+  "duration_seconds": 2.31,
   "store_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6",
   "files_scraped": 39,
   "files_uploaded": 0,
