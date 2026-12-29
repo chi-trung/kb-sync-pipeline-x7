@@ -161,14 +161,14 @@
       "updated_at": "2026-11-25T17:16:45Z"
     },
     "53497007807251": {
-      "content_hash": "d594a7d1924ba429dac2df3a350d6a1690586c0dd8ade9a88ff96014050e6191",
-      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/devicemanagementandmassprov-74h6srarizn0",
+      "content_hash": "428afa8f345e9f43ba09b1ece8a71893480a821716b2b74a63023bb584710c56",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/devicemanagementandmassprov-lfroygio1324",
       "estimated_chunks": 10,
       "filename": "device-management-and-mass-provisioning.md",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning",
       "title": "Device Management and Mass Provisioning",
-      "token_count": 3566,
-      "updated_at": "2026-11-25T17:47:47Z"
+      "token_count": 3602,
+      "updated_at": "2026-12-28T22:04:49Z"
     },
     "53952018650515": {
       "content_hash": "24d753708e5c6ffd9dca115ca16c41e6963ce809ee6bbb198b3511093909e989",
@@ -211,14 +211,14 @@
       "updated_at": "2026-11-25T17:10:49Z"
     },
     "55447693635731": {
-      "content_hash": "cf4e4c5ef1e3416ebd3ed812d2bb8f86870f1713d0cc7c6cff6d7201c72db5eb",
-      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtodisplaygrafanadashboar-4re86pxvxrg2",
-      "estimated_chunks": 22,
+      "content_hash": "817b6a265e3480e04419b2dc848cb51b7f02abc1dc744e79f596c803ac60c1d6",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtodisplaygrafanadashboar-22mql9ftp1q0",
+      "estimated_chunks": 14,
       "filename": "how-to-display-grafana-dashboards-on-optisigns.md",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns",
       "title": "How to Display Grafana Dashboards on OptiSigns",
-      "token_count": 7906,
-      "updated_at": "2026-11-25T17:12:48Z"
+      "token_count": 4920,
+      "updated_at": "2026-12-28T18:19:10Z"
     },
     "55450681344915": {
       "content_hash": "ddb385da9ef240632a3ac5c74e4d0ebcb8e0afef8ecf10744cc8b29a8038755f",
@@ -291,14 +291,14 @@
       "updated_at": "2026-11-25T17:15:38Z"
     },
     "56493703696659": {
-      "content_hash": "ab376803e57e723fd5a6ade475ca0d5439f8978f8fb2f3edd38303ddb09e6da0",
-      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtodisplaydatadogdashboar-qvw6io7jbew5",
-      "estimated_chunks": 9,
+      "content_hash": "ead8cb225a86f1fa19f53451e1102dc218bba0823bb312dc73b5cca3849b9bc3",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/howtodisplaydatadogdashboar-b1q4tig3p2xe",
+      "estimated_chunks": 10,
       "filename": "how-to-display-datadog-dashboards-on-optisigns.md",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
       "title": "How to Display Datadog Dashboards on OptiSigns",
-      "token_count": 3206,
-      "updated_at": "2026-12-01T04:08:56Z"
+      "token_count": 3342,
+      "updated_at": "2026-12-28T18:18:48Z"
     },
     "56498363329683": {
       "content_hash": "28308969ce4ba2edd1dd344f3976fbc1ea52ff5c3a9d41b56ea020eec792fd3f",
@@ -389,6 +389,46 @@
       "title": "How to Use Trash to Restore Deleted Content",
       "token_count": 1770,
       "updated_at": "2026-12-11T18:06:45Z"
+    },
+    "59039625496211": {
+      "content_hash": "78d8eed9f6321f98d12641d43dd468d7060bac1aa8995622fb73bece2ad45482",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/forgotyourpasswordordidntge-027buoqquz1c",
+      "estimated_chunks": 6,
+      "filename": "forgot-your-password-or-didn-t-get-the-reset-email.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email",
+      "title": "Forgot Your Password or Didn't Get the Reset Email",
+      "token_count": 1876,
+      "updated_at": "2026-12-28T17:10:52Z"
+    },
+    "59043693139603": {
+      "content_hash": "d670937b0fc63fd4b233cb9b51e9b4fe5ef28b4c32ab30c0c16224184de9dbd0",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/optisignsplansandpricingmd-7lu99y1rm39c",
+      "estimated_chunks": 4,
+      "filename": "optisigns-plans-and-pricing.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing",
+      "title": "OptiSigns Plans and Pricing",
+      "token_count": 1140,
+      "updated_at": "2026-12-28T20:08:12Z"
+    },
+    "59043702015891": {
+      "content_hash": "a5c302e053d39ad1ca4f4af6838733bd6b894f585a6f437c377e681decf37d38",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/getanewpairingcodeforyoursc-beapkqeexhgy",
+      "estimated_chunks": 3,
+      "filename": "get-a-new-pairing-code-for-your-screen.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
+      "title": "Get a New Pairing Code for Your Screen",
+      "token_count": 1064,
+      "updated_at": "2026-12-28T20:24:28Z"
+    },
+    "59043718910611": {
+      "content_hash": "180d34f792fb2545efac0686f7ee2a09db8333c28d05f387f6c3a9e210f3f52e",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/muteascreenorchangeitsvolum-p1o7q1ypf4ri",
+      "estimated_chunks": 3,
+      "filename": "mute-a-screen-or-change-its-volume.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume",
+      "title": "Mute a Screen or Change Its Volume",
+      "token_count": 1039,
+      "updated_at": "2026-12-28T20:16:12Z"
     }
   },
   "store_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6"

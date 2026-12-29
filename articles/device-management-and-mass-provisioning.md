@@ -1,7 +1,7 @@
 # Device Management and Mass Provisioning
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning
-Last Updated: 2026-11-25T17:47:47Z
+Last Updated: 2026-12-28T22:04:49Z
 
 - [What You'll Need](#WhatYouNeed)
 - [Devices Tab](#DevicesTab)
@@ -85,7 +85,7 @@ Next to these is the **More** option, which will expand to encompass numerous ad
 
   ![View Device Info dialog showing network, memory and storage details](https://support.optisigns.com/hc/article_attachments/53510275339283)
 - **Remote Command History -** Displays the Remote Command history. This information can also be found on the **Activity** tab.
-- **Execute Remote Commands** - Lets you execute remote commands via a direct input command.
+- **Execute Remote Commands** - Lets you execute remote commands via a direct input command. Our support team needs to enable this for your account first. To request it, contact [support@optisigns.com](mailto:support@optisigns.com).
 - **Enable/Disable Auto Update** - Lets you enable or disable the ability of this device to receive automatic updates from OptiSigns.
 - **Install APK -** Allows you to install an APK remotely.
 
