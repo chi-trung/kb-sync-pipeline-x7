@@ -429,6 +429,16 @@
       "title": "Mute a Screen or Change Its Volume",
       "token_count": 1039,
       "updated_at": "2026-12-28T20:16:12Z"
+    },
+    "59128338772755": {
+      "content_hash": "b6810358d13b71ab1664026a8b6cb41fe99889deeaed2f73e84de3a6e85dc3b9",
+      "document_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6/documents/contentapprovalwithrevuemd-syxxv9ndf3l9",
+      "estimated_chunks": 3,
+      "filename": "content-approval-with-revue.md",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue",
+      "title": "Content Approval with Revue",
+      "token_count": 774,
+      "updated_at": "2026-12-30T21:41:27Z"
     }
   },
   "store_name": "fileSearchStores/kbsupportassistantstore-s4h68b88yic6"
